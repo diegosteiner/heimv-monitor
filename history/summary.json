@@ -5,15 +5,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/app.heimv.ch.ico",
     "slug": "heimv-main",
     "status": "down",
-    "uptime": "87.21%",
+    "uptime": "87.22%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "83.14%",
-    "time": 322,
-    "timeDay": 59,
-    "timeWeek": 61,
-    "timeMonth": 63,
+    "uptimeYear": "83.42%",
+    "time": 320,
+    "timeDay": 46,
+    "timeWeek": 62,
+    "timeMonth": 62,
     "timeYear": 101,
     "dailyMinutesDown": {
       "2026-02-17": 769,
@@ -75,8 +75,7 @@
       "2025-12-23": 1440,
       "2025-12-22": 1440,
       "2025-12-21": 1440,
-      "2025-12-20": 1440,
-      "2025-12-19": 1440
+      "2025-12-20": 1440
     }
   },
   {
@@ -90,11 +89,11 @@
     "uptimeWeek": "98.70%",
     "uptimeMonth": "99.70%",
     "uptimeYear": "99.94%",
-    "time": 1547,
-    "timeDay": 1840,
-    "timeWeek": 1749,
-    "timeMonth": 1827,
-    "timeYear": 1647,
+    "time": 1549,
+    "timeDay": 2420,
+    "timeWeek": 1857,
+    "timeMonth": 1854,
+    "timeYear": 1650,
     "dailyMinutesDown": {
       "2026-01-14": 17,
       "2026-03-29": 16,
